@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Basic Home Services</title>
+<meta name="claude:search" content="A home services marketplace website where homeowners find help for their house and businesses post their services. Visitors browse pros by trade, state and rating, read reviews, message a pro, or post a job that pros answer; businesses list themselves in four steps. Swiss-style design: white page, hairline rules, very large grotesque type and flat, brightly coloured graphic posters for each trade. Like Angie's List, or a contractor directory with reviews.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Find good help for your house. Browse and message local pros, or post a job and let them answer.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.basichomeservices.com/">
+<meta property="og:title" content="Basic Home Services">
+<meta property="og:description" content="Good help for everything around the house.">
+<meta property="og:url" content="https://www.basichomeservices.com/">
+<meta property="og:image" content="https://www.basichomeservices.com/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="fonts/logo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/host-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Logo;font-weight:900;font-display:swap;src:url(fonts/logo.woff2) format("woff2")}
+@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-arrows.woff2) format("woff2");unicode-range:U+2190-2193,U+2196-2199}
+@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:"Host Grotesk";font-weight:300 800;font-display:swap;src:url(fonts/host-grotesk-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c0c0c);--ink:light-dark(#000,#fff);--dim:light-dark(#8a8a8a,#8a8a8a);--mute:light-dark(#686868,#a3a3a3);--line:light-dark(#c9c9c9,#3d3d3d);--err:light-dark(#c42a0c,#ff8f70);--g:16px;--logo:light-dark(#3f3dee,#8f8dff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.4 "Host Grotesk","Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}h1,h2,h3{font-weight:500}a{color:inherit;text-decoration:none}[hidden]{display:none!important}
+h1{font-size:clamp(44px,9.4vw,152px);line-height:.94;letter-spacing:-.045em;font-weight:400;text-wrap:balance;overflow-wrap:break-word}h1:focus{outline:none}
+h2,.t{font-size:clamp(20px,1.9vw,26px);line-height:1.18;letter-spacing:-.012em;font-weight:500}h3{font-size:16px;line-height:1.3}
+:focus-visible{outline:2px solid #3f3dee;outline-offset:3px}
+button,input,select,textarea{font:inherit;color:inherit;letter-spacing:inherit}button{cursor:pointer}
+.dim{color:var(--dim)}.mute{color:var(--mute)}.small{font-size:14px}a.go,button.go{color:var(--mute);background:none;border:0;padding:0;text-align:left}a.go:hover,button.go:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border:0;border-radius:2px;background:var(--ink);color:var(--bg);font-weight:500}.btn:hover{background:#3f3dee;color:#fff}.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.btn.line:hover{background:var(--ink);color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+
+header{position:sticky;top:0;z-index:5;background:var(--bg);padding:0 var(--g);display:flex;gap:0 var(--g);align-items:stretch}
+header nav{display:flex;align-items:flex-end;border-bottom:1px solid var(--line);gap:0 .5em}
+header .main{flex:1;font-size:clamp(28px,3.75vw,56px);line-height:1;letter-spacing:-.035em;font-weight:500;padding:12px 0 9px}
+header .sub{width:clamp(190px,20vw,300px);gap:24px;font-weight:500;font-size:15px}header .sub a{min-height:44px;display:flex;align-items:flex-end;padding-bottom:10px}
+header a{color:var(--dim)}header .sub a{color:var(--mute)}header a:hover,header a[aria-current]{color:var(--ink)!important}
+header .name{font-family:Logo,"Arial Black","Host Grotesk",sans-serif;font-weight:900!important;letter-spacing:-.04em!important;word-spacing:-.025em}
+main>div{padding:0 var(--g)}
+.bar{display:grid;grid-template-columns:1fr 1fr;gap:var(--g);border-top:1px solid var(--line);padding:11px 0 26px;margin-top:clamp(56px,7vw,112px)}
+.bar .r{display:flex;justify-content:space-between;gap:16px}
+
+.hero h1{font-weight:340;letter-spacing:-.062em;word-spacing:-.05em;line-height:.9;font-size:clamp(44px,8.7vw,200px);text-wrap:wrap;padding:clamp(28px,5.2vw,84px) 0 0;margin-left:-.05em}
+.hero .bar{margin-top:clamp(30px,4.5vw,72px);padding-bottom:18px}
+.reel{display:flex;gap:var(--g);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--g)*-1);padding:0 var(--g);scroll-padding:0 var(--g)}.reel::-webkit-scrollbar{display:none}
+.reel>a{flex:none;width:min(86vw,max(62vw,520px),1120px);scroll-snap-align:start}
+.arrows{display:flex;gap:4px}.arrows button{width:44px;height:44px;margin:-10px 0;border:0;background:none;font-size:24px;line-height:1}.arrows button:hover{color:#3f3dee}
+
+.poster{display:block;aspect-ratio:3/2;border-radius:8px;overflow:hidden;position:relative;background:var(--b0);--b0:var(--x0);--c1:var(--x1);--c2:var(--x2);--c3:var(--x3)}
+a:hover>.poster,a:focus-visible>.poster{--b0:var(--y0);--c1:var(--y1);--c2:var(--y2);--c3:var(--y3)}
+.poster svg{display:block;width:100%;height:100%}.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1px 16px;padding-top:9px;font-weight:500}.cap .t{overflow-wrap:anywhere}.cap .mute{font-weight:400}.cap .mute:last-child{text-align:right}
+.cap>:nth-child(2n){text-align:right}
+.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:56px var(--g);margin-top:34px}.card{position:relative;grid-column:span 2}.grid>:nth-child(5n+1),.grid>:nth-child(5n+2){grid-column:span 3}
+.save{position:absolute;top:0;right:0;width:52px;height:52px;border:0;background:none;display:grid;place-items:center}.save svg{width:26px;fill:#ffffffd9;stroke:#000;stroke-width:1.6}.save[aria-pressed=true] svg{fill:#000}
+.flag{position:absolute;left:0;top:0;background:#fff;color:#000;font-weight:500;font-size:14px;padding:3px 10px;border-radius:8px 0 8px 0}
+.empty{grid-column:1/-1!important;padding:8px 0 40px}.empty p{margin:6px 0 20px;color:var(--mute)}
+
+.words{display:flex;flex-wrap:wrap;gap:0 .55em;font-size:clamp(24px,3.75vw,56px);line-height:1.12;letter-spacing:-.035em;font-weight:500}.words button{background:none;border:0;padding:4px 0;color:var(--dim);min-height:44px}.words button:hover,.words [aria-pressed=true]{color:var(--ink)}
+label.f{display:block;font-size:14px;color:var(--mute)}
+input,select,textarea{width:100%;min-height:48px;padding:8px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;font-size:20px;font-weight:500;color:var(--ink)}select{appearance:none;padding-right:24px;background:linear-gradient(45deg,#0000 50%,currentColor 0) right 7px center/7px 7px no-repeat,linear-gradient(-45deg,#0000 50%,currentColor 0) right 0 center/7px 7px no-repeat}option{color:#000;background:#fff;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 1px 0 var(--ink)}::placeholder{color:var(--dim);opacity:1}textarea{min-height:130px;resize:vertical;display:block}
+.tools{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:20px var(--g);margin-top:36px}.opts{margin-top:20px;gap:4px 28px}.opts button{border:0;background:none;padding:0;min-height:44px;display:flex;gap:9px;align-items:center;font-weight:500;color:var(--mute)}.opts button::before{content:"";width:13px;height:13px;border-radius:50%;border:1.5px solid currentColor}.opts [aria-pressed=true]{color:var(--ink)}.opts [aria-pressed=true]::before{background:currentColor}
+
+.owners{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--g)}.owners li,.block{list-style:none;border-radius:2px;padding:14px 16px 16px;color:#000;display:flex;flex-direction:column;overflow:hidden}.owners li{aspect-ratio:1}.owners p{opacity:.72;font-weight:500}.owners svg{margin:auto auto -16px;width:86%;display:block}
+.say{font-size:clamp(36px,6.6vw,104px);line-height:.96;letter-spacing:-.042em;font-weight:400;margin:0 0 34px -.04em;max-width:15em;text-wrap:balance}
+footer{background:#000;color:#fff;margin-top:clamp(64px,8vw,128px);padding:14px var(--g) 28px;border-top:1px solid var(--line)}footer .name{font-size:clamp(56px,15.5vw,250px);line-height:.9;letter-spacing:-.055em;font-weight:500;display:block;margin:0 0 clamp(40px,7vw,110px) -.05em;white-space:nowrap}
+footer>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px var(--g);font-size:14px}footer nav{display:grid;align-content:start}footer nav a{min-height:32px;font-weight:500}footer nav a:hover{text-decoration:underline}footer p{color:#b5b5b5;grid-column:span 2;max-width:52ch}
+
+.top{padding:clamp(26px,4vw,64px) 0 clamp(24px,3vw,48px)}.top .say2{margin-top:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:var(--g)}.split .info{display:flex;flex-direction:column;justify-content:space-between;gap:28px}.price{font-size:clamp(44px,7vw,112px);line-height:.95;letter-spacing:-.045em;margin-left:-.04em}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--g)}.facts b{display:block;font-weight:500;font-size:clamp(24px,3.4vw,52px);line-height:1.05;letter-spacing:-.035em}
+.story{font-size:clamp(20px,1.9vw,26px);line-height:1.28;letter-spacing:-.012em;white-space:pre-line;overflow-wrap:anywhere;max-width:32em}
+dl div{display:grid;grid-template-columns:1fr 2fr;gap:var(--g);padding:10px 0;border-bottom:1px solid var(--line)}dl div:first-child{padding-top:0}dt{color:var(--mute)}dd{font-weight:500;overflow-wrap:anywhere}
+.stackf{display:grid;gap:20px;align-content:start;justify-items:start}.stackf>*{width:100%}.stackf>.btn{width:auto}
+.block{background:#f8d749;gap:14px;--mute:#4c4212;--line:#00000055;--ink:#000;align-self:start}.block .price{margin-top:14px;font-size:clamp(38px,5vw,76px)}input[type=range]{min-height:44px;border:0;padding:0;accent-color:#000;box-shadow:none}
+
+.sell{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px clamp(24px,5vw,90px);align-items:start}.sell aside{position:sticky;top:92px}
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--g);list-style:none;margin-bottom:34px}.steps button{width:100%;min-height:48px;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:9px 0;font-weight:500;color:var(--dim)}.steps .done{color:var(--ink)}.steps [aria-current]{color:var(--ink);border-color:var(--ink);box-shadow:inset 0 2px 0 var(--ink)}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:28px var(--g)}.w{grid-column:1/-1}.hint,.err{font-size:14px;display:block;margin-top:5px;color:var(--mute);font-weight:400}.err{color:var(--err);font-weight:500}.err:empty{display:none}[aria-invalid=true]{border-color:var(--err)}
+.check{display:flex;gap:12px;font-weight:500;cursor:pointer;min-height:44px}.check input{width:22px;height:22px;min-height:0;flex:none;accent-color:#3f3dee;margin:0}
+fieldset{border:0;padding:0;margin:0}legend{font-size:14px;color:var(--mute);padding:0;margin-bottom:10px}
+.groups{display:flex;flex-wrap:wrap;gap:2px 18px;margin-bottom:12px}.groups button{border:0;padding:0;background:none;min-height:36px;font-size:16px;color:var(--mute)}.groups [aria-pressed=true],.groups button:hover{color:var(--ink)}.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:8px}.pick button{border:0;padding:0;background:none;border-radius:8px;font-size:13px;text-align:left}.pick .poster{margin-bottom:3px}#kinds{gap:12px}#kinds .poster{margin:0}.pick [aria-pressed=true]{outline:2px solid var(--ink);outline-offset:3px}
+header nav{white-space:nowrap}header .sub .hw{display:none}
+.offer{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px;background:#f8d749;color:#000;border-radius:8px;padding:14px 16px 16px;margin-bottom:var(--g)}.offer b{font-weight:500;font-size:clamp(28px,4vw,60px);line-height:1;letter-spacing:-.04em}a.offer:hover{background:#000;color:#fff}
+.terms{columns:2;column-gap:var(--g)}.terms section{break-inside:avoid;padding:0 0 26px;max-width:60ch}.terms p{color:var(--mute);margin-top:4px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:2px 14px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:14px 16px;cursor:pointer;margin-bottom:10px}.opt:has(:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}.opt>:nth-child(3n){text-align:right}.opt input{width:22px;height:22px;min-height:0;accent-color:#3f3dee;margin:0}
+#toast{position:fixed;left:var(--g);bottom:var(--g);z-index:9;background:#f8d749;color:#000;border-radius:2px;padding:14px 16px;font-weight:500;display:flex;gap:20px;align-items:center;max-width:calc(100vw - 32px)}#toast button{border:0;background:none;text-decoration:underline;font-weight:600;min-height:32px}
+@media(max-width:820px){.hw{font-size:inherit}header .main .hw{display:none}header .sub .hw{display:flex}header .sub{width:auto}.grid{gap:44px var(--g)}.card,.grid>*{grid-column:span 3!important}.grid>:nth-child(5n+1){grid-column:1/-1!important}.sell{grid-template-columns:minmax(0,1fr)}.sell aside{position:static;max-width:420px}.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.tools .q{grid-column:1/-1}.owners li{aspect-ratio:auto;min-height:300px}}
+@media(max-width:600px){.plans{grid-template-columns:minmax(0,1fr)}.plan{min-height:350px}.plan .big{font-size:96px}.terms{columns:1}.bar{grid-template-columns:minmax(0,1fr)}.arrows{display:none}.bar .go{white-space:nowrap}.bar:has(.r){grid-template-columns:auto auto;justify-content:space-between}html{scroll-padding-top:110px}header{flex-wrap:wrap}header .main{flex:1 0 100%;padding-bottom:7px}header .sub{width:100%;border:0}header .sub a{min-height:40px}.card,.grid>*{grid-column:1/-1!important}.split,.owners{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:1fr 1fr;row-gap:24px}.fields{grid-template-columns:minmax(0,1fr)}.steps button{font-size:13px;line-height:1.2}footer>div{grid-template-columns:1fr 1fr}.tools{gap:18px 12px;grid-template-columns:1fr 1.5fr 1fr}.tools select{font-size:16px;letter-spacing:-.025em;padding-right:16px}}
+/* Basic Home Services: what differs from the shared style above */
+.offer{align-items:center;padding:15px 16px}.offer b,.offer .t{line-height:1.1}
+header .main{font-size:clamp(28px,3.05vw,56px)}header .sub{width:clamp(264px,21vw,320px);justify-content:space-between;gap:16px}
+header a.name[href],header a.name[href]:hover{color:var(--logo)!important}
+.hero h1{max-width:11em}
+footer .name{white-space:normal;letter-spacing:-.055em;line-height:.86}
+.star{width:.82em;height:.82em;fill:currentColor;display:inline-block;vertical-align:-.04em}.stars{display:inline-flex;gap:2px;font-size:20px;color:var(--ink)}.stars .off{color:var(--line)}
+.jobs{border-top:1px solid var(--line)}.offer+.jobs{border:0}
+.jobs a{display:grid;grid-template-columns:clamp(84px,11vw,168px) minmax(0,1.7fr) minmax(0,1fr) auto;gap:4px var(--g);padding:12px 0;border-bottom:1px solid var(--line);align-items:start}.jobs .poster{border-radius:6px}
+.jobs b{font-weight:500;font-size:clamp(22px,2.9vw,44px);line-height:1.04;letter-spacing:-.035em;text-wrap:balance;overflow-wrap:anywhere}.jobs a:hover b{color:var(--logo)}.jobs .mute{padding-top:4px}
+.marks{display:grid;gap:8px;align-content:start}.marks p{display:grid;grid-template-columns:3.6em minmax(0,1fr) 1.5em;gap:12px;align-items:center;font-weight:500}.marks i{display:block;height:22px;border-radius:4px;background:#f8d749;min-width:3px}.marks p span:last-child{text-align:right}
+.revs{display:grid;grid-template-columns:1fr 1fr;gap:0 var(--g);margin-top:28px}.revs article{border-top:1px solid var(--line);padding:14px 0 34px}.revs .t{margin:10px 0 12px;font-weight:400;line-height:1.28;overflow-wrap:anywhere}.reply{margin-top:14px;padding-left:16px;border-left:1px solid var(--line)}
+.rate{display:flex;gap:2px;margin-left:-6px}.rate label{cursor:pointer;width:44px;height:44px;display:grid;place-items:center;font-size:32px;color:#0000002e;border-radius:4px}.rate input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}.rate label:has(~ label :checked),.rate label:has(:checked){color:#000}.rate label:has(:focus-visible){outline:2px solid #3f3dee}
+.block input,.block textarea{color:#000}.block ::placeholder{color:#6d6020}.block .btn{background:#000;color:#fff;align-self:start}.block .btn:hover{background:#3f3dee}
+.steps.two{grid-template-columns:repeat(2,minmax(0,1fr))}.steps.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.list{margin-top:0}.list li{list-style:none}
+@media(max-width:1000px){header{flex-wrap:wrap}header .main{flex:1 0 100%;padding-bottom:7px}header .sub{width:100%;justify-content:flex-start;gap:24px;border:0}header .sub a{min-height:40px}html{scroll-padding-top:110px}.sell aside{top:120px}}
+@media(max-width:600px){header .main{flex-wrap:wrap;font-size:24px;gap:4px .6em}header .main .name{flex:1 0 100%;font-size:min(9.6vw,44px)}html{scroll-padding-top:140px}.jobs a{grid-template-columns:84px minmax(0,1fr)}.jobs a>:nth-child(n+3){grid-column:2;padding:0}.jobs .poster{grid-row:span 3}.revs{grid-template-columns:minmax(0,1fr)}.bar:has(dl),.bar:has(.story){grid-template-columns:minmax(0,1fr)}.tools{grid-template-columns:1fr 1fr}.tools label:nth-child(4){grid-column:1/-1}}
+</style></head><body>
+<header><nav class="main" aria-label="Main"><a class="name" href="#home" data-name></a><a href="#pros">Pros</a><a href="#jobs">Jobs</a><a href="#join">List your business</a></nav><nav class="sub" aria-label="More"><a href="#how">How it works</a><a href="#saved">Saved<span id="nsaved"></span></a><a href="#mine">My page</a></nav></header>
+<main>
+<div id="v-home">
+ <div class="hero"><h1 tabindex="-1">Good help for everything around the house</h1>
+ <div class="bar"><h2>New here</h2><div class="r t"><a class="go" href="#pros">All pros →</a><span class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></span></div></div>
+ <div class="reel" id="street" tabindex="0" aria-label="Newest pros"></div></div>
+ <section id="pros-top"><div class="bar"><h2>What needs doing?</h2><div class="r"><p class="t mute" id="count" aria-live="polite"></p></div></div>
+  <div class="words" id="cats"></div>
+  <div class="tools"><label class="f q">Search<input id="q" type="search" placeholder="Water heater, Ohio, deck"></label><label class="f">State<select id="state"></select></label><label class="f">Rating<select id="min"><option value="">Any rating</option><option value="4.5">4.5 and up</option><option value="4">4 and up</option><option value="3">3 and up</option></select></label><label class="f">Sort by<select id="sort"><option value="new">Newest</option><option value="top">Highest rated</option><option value="most">Most reviews</option><option value="old">Longest in business</option></select></label></div>
+  <div class="row opts" id="opts"></div>
+  <div class="grid" id="list"></div><p class="small mute" style="margin-top:28px">Sample pros. The businesses, people and reviews are made up.</p>
+ </section>
+ <section><div class="bar"><h2>For homeowners</h2><div class="r t"><a class="go" href="#jobs">All jobs →</a></div></div>
+  <p class="say">Not sure who to call? Say what's wrong and let pros answer.</p>
+  <a class="offer" href="#post-job"><b>Post a job</b><span class="t">Two short steps →</span></a>
+  <div class="jobs" id="homejobs"></div>
+ </section>
+ <section><div class="bar"><h2>For businesses</h2><div class="r t"><a class="go" href="#join">List your business →</a></div></div>
+  <p class="say">You do good work. Let the neighborhood know.</p>
+  <ol class="owners">
+  <li style="background:#d0beff"><h3 class="t">Post your services</h3><p class="t">Say what you do, where you work and who's coming to the door.</p><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M150 8l134 100H16z" fill="#ff5b35"/><path d="M42 108h216v42H42z" fill="#23211f"/><path d="M126 108h48v42h-48z" fill="#fff"/></svg></li>
+  <li style="background:#ff8c5d"><h3 class="t">Answer jobs</h3><p class="t">See what homeowners near you need and reply to the ones that suit you.</p><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M24 14h176v92H92l-34 30v-30H24z" fill="#000"/><path d="M128 62h150v66h-26v22l-28-22h-96z" fill="#f8d749"/></svg></li>
+  <li style="background:#cfe2da"><h3 class="t">Earn your reviews</h3><p class="t">Customers rate the work, and you can reply to every review.</p><svg viewBox="0 0 300 150" aria-hidden="true"><path d="M150 4l31 62 69 10-50 48 12 68-62-32-62 32 12-68-50-48 69-10z" fill="#3f3dee"/></svg></li></ol>
+ </section>
+</div>
+<div id="v-how" hidden>
+ <div class="top"><h1 tabindex="-1">How it works</h1></div>
+ <div class="bar" style="margin-top:0"><h2>If your house needs work</h2><dl>
+  <div><dt>Look around</dt><dd>Browse pros by trade, state and rating, and read what past customers said.</dd></div>
+  <div><dt>Send a message</dt><dd>Write to a pro directly from their page.</dd></div>
+  <div><dt>Or post a job</dt><dd>Describe the problem once. Pros who can help answer you.</dd></div>
+  <div><dt>Leave a review</dt><dd>When the work is done, tell the next homeowner how it went.</dd></div></dl></div>
+ <div class="bar" style="margin-top:30px"><h2>If you do the work</h2><dl>
+  <div><dt>List your business</dt><dd>Add your trade, your services, your story, and a poster or photo.</dd></div>
+  <div><dt>Hear from homeowners</dt><dd>People message you about their house. You decide which jobs to take.</dd></div>
+  <div><dt>Answer jobs</dt><dd>Look through posted jobs and reply to the ones you want.</dd></div>
+  <div><dt>Agree directly</dt><dd>You and the homeowner settle the work, the date and the cost between you.</dd></div></dl></div>
+ <section id="checklist"><div class="bar"><h2>Before you hire</h2><p class="t mute">General tips, not legal advice</p></div>
+  <div class="terms">
+  <section><h3>Check the license</h3><p>Rules differ by state and trade. Look the pro up on your state or city licensing site, not only on their card.</p></section>
+  <section><h3>Ask about insurance</h3><p>Ask for a certificate that shows liability cover, and workers' compensation if they bring a crew.</p></section>
+  <section><h3>Compare a few quotes</h3><p>Get more than one for bigger jobs, in writing, and make sure they cover the same work.</p></section>
+  <section><h3>Get it on paper</h3><p>Agree on the work, materials, start date, finish date and payment schedule before anyone starts.</p></section>
+  <section><h3>Hold some back</h3><p>Avoid paying the full amount up front. Tie payments to finished stages, with the last one after you've looked it over.</p></section>
+  <section><h3>Ask who pulls the permit</h3><p>Electrical, plumbing, roofing and structural work often needs one. Settle who applies for it and who meets the inspector.</p></section></div></section>
+ <section><div class="bar"><h2>About this preview</h2><dl>
+  <div><dt>Samples</dt><dd>The pros, jobs, answers and reviews are made up to show how the site will feel.</dd></div>
+  <div><dt>What you post</dt><dd>Stays in this browser. Nobody else can see it, and messages are not delivered yet.</dd></div>
+  <div><dt>Costs</dt><dd>Not decided. Nothing is charged here.</dd></div></dl></div></section>
+</div>
+<div id="v-page" hidden></div>
+</main>
+<footer><a class="name" href="#home" data-name></a><div><nav aria-label="Homeowners"><a href="#pros">Find a pro</a><a href="#post-job">Post a job</a><a href="#saved">Saved</a><a href="#checklist">Before you hire</a></nav><nav aria-label="Businesses"><a href="#join">List your business</a><a href="#jobs">Jobs to answer</a><a href="#mine">My page</a><a href="#how">How it works</a></nav><p>basichomeservices.com<br>Early preview. Anything you post, save or write stays in this browser, and messages are not delivered yet. Check licenses and insurance yourself before you hire.</p></div></footer>
+<div id="toast" role="status" hidden></div>
+<script>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('bhs-'+k))??d}catch{return d}},put=(k,v)=>{try{localStorage.setItem('bhs-'+k,JSON.stringify(v));return true}catch{return false}};
+const NAME='Basic Home Services'; // the site's name, shown in the header and footer
+const CATS={'Plumbing':'tap','Electrical':'bolt','Heating & cooling':'snow','Roofing':'house','Painting':'roller','Handyman':'hammer','Remodeling':'saw','Floors & tile':'bricks','Cleaning':'bucket','Yard & garden':'leaf','Fences & decks':'fence','Doors & locks':'door','Pests':'bug','Moving':'truck','Appliances':'drum'};
+// Sample businesses. Everything here, including the reviews, is made up.
+// A review is [first name, stars, days ago, the job, what they said, the pro's reply]
+const S=(id,name,what,cat,town,state,since,crew,owner,color,sym,days,o,story,does,reviews)=>({id,name,what,cat,town,state,since,crew,owner,color,sym,days,lic:!!o.lic,free:!!o.free,urgent:!!o.urgent,area:o.area,hours:o.hours,story,does,reviews});
+const SAMPLES=[
+S('dottie',"Dottie's Plumbing",'Plumber','Plumbing','Dayton','Ohio',1994,4,'Dottie',2,'tap',1,{lic:1,free:1,urgent:1,area:'Dayton and 25 miles around',hours:'Weekdays 7 to 5, emergencies any time'},"I learned the trade from my uncle, who couldn't stand a drip. Thirty years on, neither can I.\n\nWe fix the small things other shops won't come out for. You'll get a text with a photo of whoever is on the way, and we put our boots in a bag at the door.",'Leaks and drips, water heaters, drains, toilets, repiping',[
+['Marian',5,12,'Kitchen faucet','She had the old faucet out before my coffee was done. Showed me the worn washer and explained how to shut the water off next time.'],
+['Theo',5,40,'Water heater','Ours failed on a Sunday night. They were here by nine and we had hot showers in the morning.'],
+['Priya',4,75,'Slow drain','Good, tidy work. They arrived a little later than planned, but they called ahead to say so.','Thanks, Priya. The job before yours had a surprise behind the wall. Glad the drain is running.'],
+['Walt',5,160,'Toilet replacement','Straight answers, no upsell. The bathroom was cleaner when they left.']]),
+S('brightside','Brightside Electric','Electrician','Electrical','Tacoma','Washington',2008,6,'Andre',1,'bolt',3,{lic:1,urgent:1,area:'Pierce County',hours:'Monday to Saturday, 8 to 6'},"Old houses are our favorite. We've traced knob-and-tube through a hundred attics and still like the puzzle.\n\nEvery visit ends with a labeled panel, so the next person isn't guessing which breaker runs the fridge.",'Panels, rewiring, outlets, lighting, car chargers',[
+['Joss',5,20,'New panel','Swapped a panel from the sixties in one day and walked me through every circuit.'],
+['Helen',5,64,'Car charger','Neat conduit, tidy garage, and they met the inspector so I could stay at work.'],
+['Omar',4,130,'Recessed lights','The lights look great. We needed a second visit for one dimmer, which they handled without fuss.']]),
+S('larkspur','Larkspur Lawn & Garden','Gardeners','Yard & garden','Raleigh','North Carolina',2011,7,'Inez',6,'leaf',2,{free:1,area:'Raleigh, Cary and Garner',hours:'Weekdays 7 to 4'},"We look after about ninety gardens, from tidy front lawns to half-wild back lots.\n\nTell us what you like and how much weeding you want to do yourself. We'll plant accordingly.",'Mowing, planting, pruning, mulching, spring and fall cleanup',[
+['Beth',5,9,'Spring cleanup','Two people, four hours, and I can see my back fence again.'],
+['Calvin',5,55,'New flower beds','Inez asked what my grandmother grew and worked it into the plan. I tear up a bit when the peonies open.'],
+['Rosa',4,98,'Weekly mowing','Reliable every Thursday. I had to ask once about the edges, and they have been perfect since.'],
+['Dev',5,190,'Pruning','Saved an apple tree that two other people told me to cut down.']]),
+S('truecoat','True Coat Painters','House painters','Painting','Madison','Wisconsin',2002,5,'Sven',4,'roller',5,{free:1,lic:1,area:'Dane County',hours:'Weekdays 8 to 5'},"Paint is the last ten percent. The rest is washing, scraping, filling and sanding, and that's where we spend our time.\n\nWe'll paint test squares on your wall and leave them for a week before you choose.",'Interiors, exteriors, cabinets, trim, wallpaper removal',[
+['Nadia',5,30,'Living room','The lines along the ceiling are so sharp my brother accused me of using a filter.'],
+['Glenn',5,88,'House exterior','They spent three days on prep before opening a can. You can tell.'],
+['Pat',4,140,'Kitchen cabinets','Lovely finish. The smell took a couple of days longer to clear than I expected.','Fair point, Pat. We now use a low-odor enamel for kitchens.']]),
+S('mendall','Mend-All Mike','Handyman','Handyman','Tulsa','Oklahoma',2015,1,'Mike',0,'hammer',4,{area:'Tulsa and Broken Arrow',hours:'Tuesday to Saturday, 9 to 6'},"Give me the list on the fridge. Sticky doors, loose railings, the shelf you bought last spring.\n\nIt's only me, so the person you message is the person who turns up.",'Small repairs, shelves, furniture assembly, drywall patches, caulking',[
+['Lorraine',5,15,'A list of nine things','Nine things on the list, nine things done, and he fixed the squeaky stair for good measure.'],
+['Ty',5,47,'Drywall patch','I cannot find where the hole was. I have looked.'],
+['Jean',3,110,'Shelves','The shelves are solid, but it took a while to find a date that worked.','You are right, Jean, spring got away from me. I now keep Saturdays open for small jobs.'],
+['Marcus',5,170,'TV mount','In and out in an hour, wires hidden, no mess.']]),
+S('northwind','Northwind Heating & Air','Heating and cooling','Heating & cooling','Duluth','Minnesota',1986,9,'Karin',1,'snow',7,{lic:1,urgent:1,free:1,area:'Duluth, Superior and the North Shore',hours:'Every day, with someone on call overnight'},"When it's twenty below, a dead furnace can't wait for Monday. Someone on our crew is always awake.\n\nWe'd rather keep a good furnace going than sell you a new one, and we'll tell you honestly which kind you have.",'Furnaces, heat pumps, air conditioning, ducts, yearly tune-ups',[
+['Ingrid',5,6,'Furnace out','They picked up at 2 a.m. and the house was warm by four.'],
+['Sam',5,52,'Heat pump','Clear plan, clean install, and they came back in the first cold snap to check on it.'],
+['Lou',4,120,'Tune-up','Thorough and friendly. The appointment window was a wide one.']]),
+S('highridge','High Ridge Roofing','Roofers','Roofing','Boise','Idaho',1999,12,'Teresa',5,'house',9,{lic:1,free:1,area:'Boise, Meridian and Nampa',hours:'Monday to Saturday, 7 to 5'},"We photograph your roof before we climb down, so you can see what we saw.\n\nIf it only needs a dozen shingles, that's what we'll do. We sweep the yard for nails twice.",'Repairs, replacement, gutters, skylights, storm damage',[
+['Frank',5,25,'Storm repair','Tarped it the same evening and had it repaired by the weekend.'],
+['Alicia',5,80,'New roof','Started Monday, finished Wednesday. My kids went barefoot in the grass on Thursday.'],
+['Ned',4,150,'Gutters','Solid work. One downspout needed moving and they came straight back.']]),
+S('goodfence','Good Neighbor Fence & Deck','Fence and deck builders','Fences & decks','Lexington','Kentucky',2005,5,'Ray',7,'fence',6,{free:1,lic:1,area:'Lexington and the counties around it',hours:'Weekdays 8 to 5'},"Two brothers, a cousin and a very old post-hole digger.\n\nWe'll talk to the folks next door before we start. A fence goes better when both sides know what's coming.",'Wood fences, gates, decks, porch repair, staining',[
+['Carla',5,33,'Cedar fence','Straight as a ruler on a yard that is anything but.'],
+['Ben',5,102,'Back deck','We have eaten dinner outside every night since they finished.'],
+['Yuki',5,175,'Gate repair','The gate closes with one finger now.']]),
+S('sudsy','Two Buckets Cleaning','House cleaners','Cleaning','Providence','Rhode Island',2013,8,'Fatima',3,'bucket',8,{area:'Providence, Cranston and Pawtucket',hours:'Monday to Saturday, 8 to 4'},"The same two people every visit, so nobody has to explain the cat twice.\n\nWe bring everything, and we're happy to use yours if you prefer it.",'Weekly cleaning, deep cleans, move-outs, windows, laundry',[
+['Gwen',5,11,'Every other week','They remember that I hate lemon scent. Three years running.'],
+['Hugo',4,58,'Deep clean','The oven looks new. They missed a windowsill and did it first thing next visit.'],
+['Annette',5,92,'Move-out clean','The landlord asked for their number.'],
+['Paulo',5,143,'Every week','Kind, careful and always on time.']]),
+S('squarefoot','Square Foot Tile','Tile setter','Floors & tile','Santa Fe','New Mexico',2001,3,'Mateo',0,'bricks',12,{lic:1,area:'Santa Fe and Los Alamos',hours:'Weekdays 8 to 4'},"I lay the whole pattern out dry before I mix anything. You get to walk on it, change your mind, and walk on it again.\n\nHandmade tile is never quite square. That's the good part.",'Kitchens, bathrooms, patios, grout repair, handmade tile',[
+['Odette',5,44,'Shower','It is the nicest room in the house now, and it is a shower.'],
+['Rich',5,125,'Kitchen floor','He moved one tile five times until the pattern met the doorway.'],
+['Simone',4,200,'Patio','Beautiful work. Rain pushed us back a week.']]),
+S('oldoak','Old Oak Remodeling','Kitchens and baths','Remodeling','Burlington','Vermont',1991,8,'June',8,'saw',10,{lic:1,free:1,area:'Chittenden County',hours:'Weekdays 7:30 to 4'},"One kitchen at a time. We don't start yours until the last one is finished, and we don't leave for another job halfway through.\n\nYou'll have a sink and a working stove for all but a few days.",'Kitchens, bathrooms, built-ins, additions, basements',[
+['Dana',5,60,'Kitchen','Finished two days early. I did not know that could happen.'],
+['Elliot',4,155,'Bathroom','Careful, talented people. The vanity arrived late, which was not their fault.'],
+['Marguerite',5,230,'Window seat','I read there every morning.']]),
+S('gentle','Gentle Giants Moving','Movers','Moving','Baton Rouge','Louisiana',2009,14,'Curtis',4,'truck',13,{lic:1,free:1,area:'Louisiana and into Texas and Mississippi',hours:'Every day, 7 to 7'},"Pianos, plants, your grandmother's china cabinet. We wrap it like it's ours.\n\nCurtis's mother labels every box, and she has never lost one.",'House moves, packing, single heavy items, storage runs',[
+['Renee',5,18,'Three-bedroom house','Not one chip, not one scratch, and they sang the whole time.'],
+['Al',4,70,'Upright piano','Got it up a very narrow stair. Took longer than we guessed.'],
+['Keiko',5,115,'Apartment','They put the bed together first so I could sleep. Small thing, big thing.']]),
+S('bugbegone','Humble Bug Pest Control','Pest control','Pests','Macon','Georgia',2010,4,'Winnie',5,'bug',11,{lic:1,free:1,area:'Bibb and Houston counties',hours:'Weekdays 8 to 6, Saturday mornings'},"We start by finding how they get in. Sealing a gap does more than spraying a room.\n\nWe'll tell you what we use and when it's safe for kids and pets to come back in.",'Ants, termites, mice, wasps, sealing entry points',[
+['Tasha',5,28,'Ants','Found the gap behind the dishwasher in ten minutes. No ants since.'],
+['Bill',5,99,'Wasps','Moved the nest instead of killing it. I liked that.'],
+['Corinne',4,180,'Mice','It took two visits, as they said it would.']]),
+S('openers','Front Door Locksmith','Locks and doors','Doors & locks','Albany','New York',1978,2,'Sal',7,'door',14,{lic:1,urgent:1,area:'Albany, Troy and Schenectady',hours:'Any time you are locked out'},"My father cut keys here and so do I. If you're standing on the step in your socks, say so and I'll drive faster.\n\nI also hang doors, fix sticky ones, and rescue old mortise locks that people want to throw away.",'Lockouts, new locks, old locks, door hanging, keys',[
+['Mina',5,14,'Locked out','Eleven at night, in the rain. He was cheerful about it.'],
+['George',5,77,'Antique lock','He made a part for a lock from 1910.'],
+['Shay',5,133,'New front door','Closes with a click instead of a shoulder.']])];
+// Sample jobs. An answer is [business id, what they said, days ago]
+const J=(id,what,cat,town,state,owner,color,days,when,home,story,answers)=>({id,what,cat,town,state,owner,color,days,when,home,story,answers,job:true});
+const JOBS=[
+J('drip','Shower drips all night','Plumbing','Kettering','Ohio','Alma',7,0,'This week','House','It started as a drip and now it is more of a trickle. I have turned the handle as far as it goes. The house is from 1962 and I think the valve is too.',[['dottie','Sounds like a worn cartridge or seat, and we carry both on the van. Could you send a photo of the handle? We have room on Thursday morning.',0]]),
+J('porch','Porch steps are rotting','Fences & decks','Georgetown','Kentucky','Desmond',3,1,'In the next month','House','Four wooden steps up to the front porch. The bottom two are soft. I would like them rebuilt with a handrail, because my mother visits often.',[['goodfence','Happy to come and look. We would check the stringers too, since soft treads often mean soft supports. Handrail is no trouble.',1]]),
+J('nursery','Paint a small bedroom before March','Painting','Middleton','Wisconsin','Kit',0,2,'By a set date','House','About ten by eleven feet, currently dark purple, sorry. We want a warm white. The baby is due in the middle of March, so low-odor paint please.',[['truecoat','Congratulations! Dark purple needs a stain-blocking primer first, then two coats. We can leave test squares this week.',1]]),
+J('outlets','Half the kitchen outlets are dead','Electrical','Lakewood','Washington','Bram',4,3,'This week','Condo','Three outlets on one wall stopped working after I ran the toaster and kettle together. The breaker looks fine to me, but I am not touching it again.',[['brightside','Good call leaving it alone. It may be a tripped outlet upstream or a loose connection. We can look tomorrow afternoon.',2]]),
+J('yard','Turn a patch of mud into a garden','Yard & garden','Cary','North Carolina','Lucille',2,4,'No rush','House','The builders left and so did the grass. Roughly twenty by thirty feet, full sun, slopes toward the house a little. I would love something bees like.',[['larkspur','We would sort out that slope first so water runs away from the house. Then coneflower, asters and mountain mint, and the bees will find you.',3]]),
+J('piano','Move a piano two streets over','Moving','Port Allen','Louisiana','Ferris',6,6,'In the next month','House','An upright, no stairs at my end, three steps at the other. It belonged to my teacher and it is going to one of her students.',[])];
+// name, ground, then three inks
+const PAL=[['Orange','#ee4b27','#111','#ffd0bd','#f8d749'],['Blue','#3f3dee','#fff','#ff8262','#b5b8ff'],['Mint','#cfe2da','#ef5aae','#6f8027','#7396ea'],['Lilac','#d0beff','#ff5b35','#23211f','#fff'],['Yellow','#f8d749','#111','#3f3dee','#fff'],['Grey','#e6e6e6','#ee4b27','#111','#9a9a9a'],['Forest','#14532f','#ffb3d9','#f8d749','#7cc698'],['Pink','#ffb7d5','#d3271c','#3f3dee','#fff'],['Black','#161616','#f8d749','#ff8c5d','#fff']];
+const A='var(--c1)',B='var(--c2)',C='var(--c3)',G='var(--b0)';
+const many=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const ART={
+letter:l=>`<circle cx="430" cy="130" r="190" fill="${C}"/><text x="300" y="368" text-anchor="middle" font-family="Host Grotesk,Helvetica,Arial,sans-serif" font-weight="600" font-size="470" fill="${A}">${e((l.hide?l.what:l.name)?.trim()?.[0]?.toUpperCase()||'A')}</text>`,
+chair:()=>`<circle cx="386" cy="168" r="148" fill="${C}"/><path d="M168 30h34v370h-34zM168 218h250v36H168zM384 218h34v182h-34z" fill="${A}"/><path d="M202 58h56v136h-56z" fill="${B}"/><path d="M202 318h182v18H202z" fill="${A}"/>`,
+rooms:()=>many(12,i=>{const x=64+(i%4)*126,y=28+(i/4|0)*122,f=[A,C,A,A,A,A,B,A,C,A,A,A][i];return `<path d="M${x} ${y+102}V${y+46}a47 47 0 0 1 94 0v56z" fill="${f}"/><path d="M${x+45} ${y}h4v102h-4zM${x} ${y+50}h94v4H${x}z" fill="${G}"/>`}),
+leaf:()=>`<path d="M293 0h14v400h-14z" fill="${B}"/>${many(3,i=>{const y=128+i*132,f=[A,C,A][i],g=[C,A,C][i];return `<path d="M293 ${y}C120 ${y+10} 60 ${y-70} 50 ${y-120}c130-20 230 20 243 120z" fill="${f}"/><path d="M307 ${y}c173 10 233-70 243-120-130-20-230 20-243 120z" fill="${g}"/>`})}`,
+drum:()=>`<circle cx="300" cy="200" r="184" fill="${A}"/><circle cx="300" cy="200" r="150" fill="${C}"/><path d="M150 200q38-44 75 0t75 0 75 0 75 0a150 150 0 0 1-300 0z" fill="${B}"/><path d="M165 262q34-30 68 0t67 0 67 0 68 0" fill="none" stroke="${C}" stroke-width="12"/><circle cx="60" cy="54" r="26" fill="${A}"/><path d="M500 34h70v14h-70zm0 28h70v14h-70z" fill="${A}"/>`,
+nuts:()=>many(6,i=>{const x=112+(i%3)*188,y=106+(i/3|0)*188,f=[A,B,A,C,A,B][i];return `<path d="M${x-92} ${y}l46-80h92l46 80-46 80h-92z" fill="${f}"/><circle cx="${x}" cy="${y}" r="40" fill="${G}"/>`})
+};
+// Every poster: its group, its label, the words that call for it, and the drawing on a 600 x 400 sheet
+const ring=(x,y,r,w,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${f}" stroke-width="${w}"/>`,dot=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,shp=(p,f,o='')=>`<path d="${p}" fill="${f}" ${o}/>`,ln=(p,f,w)=>`<path d="${p}" fill="none" stroke="${f}" stroke-width="${w}"/>`,box=(x,y,w,h,f,r=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}"/>`;
+const KINDS={
+house:['Building','House','roof\\w*|real estate|realty|homes?|house\\w*|construction|builders?|contractors?|remodel\\w*|property management|siding|windows and doors|insulation',()=>box(400,56,46,110,A)+shp('M300 22l246 184H54z',B)+box(116,206,368,170,A)+box(268,256,64,120,G)+box(158,246,64,58,B)+box(378,246,64,58,B)],
+hammer:['Building','Hammer','hammers?|handyman|handywoman|contractors?|construction|builders?|framing|carpent\\w*|demolition|remodel\\w*|renovat\\w*|decks?',()=>`<g transform="translate(10 24) rotate(-38 300 200) scale(.94)">${box(272,116,56,276,B,18)}${shp('M170 30h196c50 0 84 20 104 62-40-14-70-10-94 28H224v-14h-54z',A)}${box(136,20,48,110,A,10)}</g>`],
+saw:['Building','Saw blade','saws?|sawmill|lumber\\w*|timber|millwork|woodwork\\w*|cabinet\\w*|flooring|floors?',()=>shp(many(16,i=>{const a=i*Math.PI/8,p=(r,t)=>(300+r*Math.cos(t)).toFixed(1)+' '+(200+r*Math.sin(t)).toFixed(1);return (i?'L':'M')+p(186,a)+'L'+p(146,a+.12)})+'z',A)+dot(300,200,96,B)+dot(300,200,26,G)],
+bricks:['Building','Bricks','brick\\w*|mason\\w*|concrete|paving|pavers?|stone\\w*|tiles?|tiling|countertops?|granite|chimneys?',()=>many(4,r=>many(4,i=>box(r%2?i*160-32:i*160-112,24+r*92,144,76,[A,B,A,C][(i+r*3)%4],6)))],
+roller:['Building','Paint roller','paint\\w*|drywall|wallpaper|interior design\\w*|decorat\\w*',()=>ln('M446 92h64v104H300v54',B,22)+box(272,244,56,144,B,20)+box(96,38,356,110,A,22)+box(120,62,24,62,G,12)],
+nuts:['Building','Hardware','hardware|bolts|fasteners',ART.nuts],
+chair:['Building','Chair','furniture|chairs?|antiques?',ART.chair],
+door:['Building','Door','doors?|locks?|locksmiths?|keys?|entry\\w*',()=>box(190,20,220,380,A)+box(222,54,68,120,G)+box(310,54,68,120,G)+box(222,204,156,150,B)+dot(384,214,13,C)+box(120,384,360,16,C)],
+ladder:['Building','Ladder','ladders?|gutters?|siding|exteriors?|christmas lights',()=>`<g transform="rotate(12 300 200)">${many(6,i=>box(226,24+i*68,148,22,B))}${box(204,-40,30,490,A)}${box(366,-40,30,490,A)}</g>`+dot(500,90,46,C)],
+window:['Building','Window','windows?|glass|glazier\\w*|glazing|blinds|shutters?|window install\\w*',()=>box(150,34,300,310,A)+box(176,60,112,116,C)+box(312,60,112,116,B)+box(176,200,112,118,B)+box(312,200,112,118,C)+box(118,344,364,28,A)],
+tap:['Repairs','Faucet','plumb\\w*|faucets?|bathrooms?|kitchens?|kitchen and bath|drains?|septic|sewer',()=>box(196,40,150,28,B,14)+box(256,56,30,70,B)+shp('M96 120h250c84 0 126 50 126 126h-84c0-28-14-42-42-42H96z',A)+box(66,100,44,124,A,10)+shp('M430 268c26 36 38 54 38 74a38 38 0 0 1-76 0c0-20 12-38 38-74z',C)],
+wrench:['Repairs','Wrench','plumb\\w*|hvac|heating|air conditioning|mechanics?|repairs?|handyman|machine shop|appliances?|maintenance|welding|tools?',()=>`<g transform="rotate(42 300 200)">${box(268,120,64,270,A,32)}${dot(300,72,84,A)}${shp('M270-30h60v104l-30 22-30-22z',G)}${dot(300,352,13,G)}</g>`+shp('M424 246h72l36 62-36 62h-72l-36-62z',B)+dot(460,308,26,G)],
+drop:['Repairs','Water drop','pools?|water\\w*|oil|irrigation|swim\\w*|surf\\w*|hot tubs?|wells?',()=>shp('M300 6c88 118 140 182 140 244a140 140 0 0 1-280 0c0-62 52-126 140-244z',A)+shp('M160 250q35-32 70 0t70 0 70 0 70 0a140 140 0 0 1-280 0z',B)],
+bolt:['Repairs','Lightning','electric\\w*|solar|batter(y|ies)|energy|power|lighting',()=>shp('M356 6L150 226h122l-46 168 224-240H318z',A)+shp('M96 70h84v18H96zM64 122h84v18H64zM420 262h84v18h-84zM392 314h84v18h-84z',B)],
+bulb:['Repairs','Light bulb','ideas?|invent\\w*|creative|innovation|lighting|lamps?|lights?|training',()=>shp('M300 20c82 0 138 58 138 134 0 62-46 86-58 138H220c-12-52-58-76-58-138 0-76 56-134 138-134z',A)+ln('M258 288l-22-116 64 40 64-40-22 116',B,13)+box(228,306,144,24,B,12)+box(240,340,120,24,B,12)],
+snow:['Repairs','Snowflake','hvac|heating|cooling|air conditioning|refrigerat\\w*|snow\\w*|ski|ice|frozen|furnaces?',()=>many(6,i=>`<g transform="rotate(${i*60} 300 200)">${ln('M300 200V24M300 104l-44-40M300 104l44-40M300 152l-34-30M300 152l34-30',i%2?B:A,18)}</g>`)+dot(300,200,24,A)],
+flame:['Repairs','Flame','fire\\w*|flames?|fireplaces?|stoves?|propane|gas|heating oil|welding|welders?|blacksmith|foundry|candles making|pottery|ceramics?|glass ?blow\\w*',()=>shp('M316 12c10 86 126 128 126 244a142 132 0 0 1-284 0c0-62 38-92 56-146 24 18 34 36 38 62 44-40 64-92 64-160z',A)+shp('M306 196c8 44 62 62 62 118a68 66 0 0 1-136 0c0-34 20-48 28-76 14 8 20 18 22 30 16-20 24-42 24-72z',B)],
+drum:['Repairs','Washer','laundr\\w*|washers?|coin wash|appliances?',ART.drum],
+key:['Repairs','Key','locks?|locksmiths?|keys?|self storage|storage|rentals?|security|property',()=>ring(176,200,92,48,A)+shp('M284 180h276v40H284zM442 214h38v66h-38zM508 214h38v48h-38z',A)+dot(176,200,34,B)],
+shield:['Repairs','Shield','secur\\w*|alarms?|guards?|protect\\w*|inspect\\w*|cyber\\w*|fire protection',()=>shp('M300 18l158 54v116c0 96-66 160-158 194-92-34-158-98-158-194V72z',A)+shp('M300 18l158 54v116c0 96-66 160-158 194z',B)+ln('M226 194l54 54 98-108',G,28)],
+leaf:['Outside','Leaves','nurser(y|ies)|garden\\w*|plants?|greenhouse|organic|herbs?|landscap\\w*',ART.leaf],
+tree:['Outside','Tree','landscap\\w*|trees?|lawns?|arborists?|christmas|forestry|lumber|timber|parks?|campgrounds?|camping',()=>box(276,318,48,82,B)+shp('M300 6l112 138H188z',A)+shp('M300 88l144 142H156z',A)+shp('M300 178l176 150H124z',A)+shp('M246 144h108l-14 16h-80zM216 230h168l-16 16H232z',B)],
+fence:['Outside','Fence','fenc\\w*|decks?|gates?|porch\\w*|pergolas?|patios?|railings?',()=>dot(470,110,80,C)+box(0,176,600,30,B)+box(0,300,600,30,B)+many(6,i=>shp(`M${18+i*98} 400V120l37-46 37 46v280z`,A))],
+mower:['Outside','Mower','lawns?|mow\\w*|yards?|lawn care|grass',()=>ln('M330 210L500 40h60',B,20)+shp('M96 218h270l56 90H70z',A)+box(160,166,120,60,B,10)+dot(136,320,50,G)+dot(136,320,40,A)+dot(136,320,14,G)+dot(376,308,64,G)+dot(376,308,54,A)+dot(376,308,18,G)+many(15,i=>shp(`M${i*42-6} 400l24-44 24 44z`,C))],
+sun:['Outside','Sun','solar|sun\\w*|tanning|beach\\w*|summer|resorts?|patios?|awnings?',()=>dot(300,200,92,A)+many(12,i=>`<rect x="286" y="22" width="28" height="62" rx="14" fill="${i%2?B:C}" transform="rotate(${i*30} 300 200)"/>`)],
+umbrella:['Outside','Umbrella','insur\\w*|umbrellas?|weather|rain|gutters?|waterproof\\w*',()=>ln('M300 190v134a38 38 0 0 1-76 0',C,20)+shp('M66 218a234 194 0 0 1 468 0 39 30 0 0 0-78 0 39 30 0 0 0-78 0h-156a39 30 0 0 0-78 0 39 30 0 0 0-78 0z',A)+shp('M222 218c0-90 34-160 78-194 44 34 78 104 78 194a39 30 0 0 0-78 0 39 30 0 0 0-78 0z',B)],
+flower:['Outside','Flower','flowers?|florists?|floral|bouquets?|roses',()=>shp('M291 180h18v220h-18z',B)+shp('M292 372c-20-70-80-86-128-78 8 54 66 84 128 78zM308 340c14-62 70-80 118-72-6 52-60 78-118 72z',B)+many(7,i=>`<ellipse cx="300" cy="72" rx="37" ry="60" fill="${A}" transform="rotate(${i*360/7} 300 138)"/>`)+dot(300,138,38,B)],
+bee:['Outside','Bee','bees?|honey|beekeep\\w*|apiar(y|ies)',()=>`<ellipse cx="236" cy="104" rx="62" ry="88" fill="${B}" transform="rotate(-24 236 104)"/><ellipse cx="350" cy="104" rx="62" ry="88" fill="${B}" transform="rotate(24 350 104)"/>`+shp('M176 158h210a96 96 0 0 1 0 192H176a96 96 0 0 1 0-192z',A)+box(196,158,40,192,C)+box(280,158,40,192,C)+dot(424,232,14,G)],
+bug:['Outside','Bug','pests?( control)?|extermin\\w*|termites?|ants?|bugs?|mice|rodents?|wasps?',()=>ln('M210 160L120 100V50M196 224H84M210 288l-90 50v50M390 160l90-60V50M404 224h112M390 288l90 50v50M262 84L226 26M338 84l36-58',C,18)+dot(300,112,62,B)+`<ellipse cx="300" cy="240" rx="112" ry="140" fill="${A}"/>`+box(292,104,16,276,G)+dot(246,200,20,B)+dot(354,200,20,B)+dot(246,286,20,B)+dot(354,286,20,B)],
+bucket:['Inside','Bucket','clean\\w*|janitor\\w*|maid|housekeeping|pressure wash\\w*',()=>ln('M172 168c0-168 256-168 256 0',B,18)+shp('M150 160h300l-42 222H192z',A)+shp('M158 202h284l-6 34H164z',B)+dot(488,96,34,A)+dot(530,160,20,B)+dot(98,120,26,B)+dot(74,60,16,A)],
+sparkle:['Inside','Sparkle','clean\\w*|maids?|housekeep\\w*|janitor\\w*|polish\\w*|restoration|window washing',()=>shp('M248 34c18 118 48 148 166 166-118 18-148 48-166 166-18-118-48-148-166-166 118-18 148-48 166-166z',A)+shp('M462 26c9 56 22 69 78 78-56 9-69 22-78 78-9-56-22-69-78-78 56-9 69-22 78-78z',B)+shp('M470 254c7 44 18 55 62 62-44 7-55 18-62 62-7-44-18-55-62-62 44-7 55-18 62-62z',C)],
+sofa:['Inside','Sofa','sofas?|couch(es)?|furniture|mattress(es)?|interior\\w*|home staging|living|carpets?|rugs?|blinds|curtains',()=>box(126,82,348,180,A,34)+box(66,168,96,164,B,34)+box(438,168,96,164,B,34)+box(150,214,142,84,C,14)+box(308,214,142,84,C,14)+box(110,296,380,42,B)+box(120,338,24,38,A)+box(456,338,24,38,A)],
+truck:['Inside','Truck','truck\\w*|moving|movers|delivery|freight|logistics|couriers?|towing|haul\\w*|shipping|distribut\\w*|food truck',()=>box(44,74,318,222,A,10)+box(44,150,318,34,B)+shp('M378 142h92l88 86v68H378z',B)+shp('M402 166h58l54 54H402z',G)+dot(148,304,58,G)+dot(148,304,44,A)+dot(148,304,16,G)+dot(450,304,58,G)+dot(450,304,44,A)+dot(450,304,16,G)],
+box:['Inside','Package','packag\\w*|box(es)?|mail\\w*|wholesal\\w*|warehouse|import\\w*|export\\w*|fulfillment|suppl(y|ies|ier)',()=>shp('M300 22l190 88-190 88-190-88z',C)+shp('M110 128l180 84v170l-180-84z',A)+shp('M490 128l-180 84v170l180-84z',B)],
+calendar:['Inside','Calendar','events?|weddings?|planners?|planning|scheduling|bookings?|venues?|part(y|ies) rentals?',()=>box(112,62,376,316,A,20)+shp('M132 62h336a20 20 0 0 1 20 20v60H112V82a20 20 0 0 1 20-20z',B)+box(190,24,26,76,C,13)+box(384,24,26,76,C,13)+many(8,i=>box(150+i%4*80,176+(i/4|0)*92,60,60,i===5?B:G,8))],
+letter:['Any business','Initial','',ART.letter],
+rooms:['Any business','Windows','apartments?|property management|office building',ART.rooms],
+rise:['Any business','Sunrise','',()=>many(4,i=>`<path d="M${40+i*56} 400a${260-i*56} ${260-i*56} 0 0 1 ${520-i*112} 0z" fill="${[A,B,C,A][i]}"/>`)],
+rings:['Any business','Rings','',()=>dot(300,200,186,A)+dot(300,200,140,B)+dot(300,200,94,C)+dot(300,200,48,G)],
+dots:['Any business','Dots','',()=>many(24,i=>dot(50+i%6*100,50+(i/6|0)*100,[38,20,30,14,38][(i*7+(i/6|0))%5],[A,B,C,A,B][(i*3+(i/6|0))%5]))],
+waves:['Any business','Waves','',()=>many(5,i=>ln(`M-30 ${50+i*76}q55-62 110 0t110 0 110 0 110 0 110 0 110 0`,[A,B,C][i%3],30))],
+arches:['Any business','Arches','',()=>many(3,i=>{const x=i*200,f=[A,B,C];return shp(`M${x+12} 400V188a88 88 0 0 1 176 0v212z`,f[i])+shp(`M${x+52} 400V196a48 48 0 0 1 96 0v204z`,f[(i+1)%3])+dot(x+100,50,26,f[(i+2)%3])})],
+stripes:['Any business','Stripes','',()=>many(7,i=>shp(`M${i*120-160} 400L${i*120+40} 0h60L${i*120-100} 400z`,[A,B,C][i%3]))],
+steps:['Any business','Steps','',()=>many(5,i=>box(50+i*100,310-i*62,100,90+i*62,[A,B,C,A,B][i]))+dot(110,90,46,C)],
+star:['Any business','Star','',()=>shp('M300 14l54 112 123 17-89 86 22 123-110-59-110 59 22-123-89-86 123-17z',A)+dot(300,212,46,B)+dot(82,84,24,C)+dot(518,84,24,C)],
+pinwheel:['Any business','Pinwheel','',()=>many(4,i=>`<g transform="rotate(${i*90} 300 200)">${shp('M300 200V20a90 90 0 0 1 0 180z',i%2?B:A)}</g>`)+dot(300,200,24,C)],
+quilt:['Any business','Quilt','',()=>many(24,i=>{const x=i%6*100,y=(i/6|0)*100,k=(i*5+(i/6|0)*3)%8,f=[A,B,C][k%3];return `<g transform="rotate(${k%4*90} ${x+50} ${y+50})">${k%2?shp(`M${x} ${y}h100a100 100 0 0 1-100 100z`,f):shp(`M${x} ${y}h100L${x} ${y+100}z`,f)}</g>`})],
+};
+const SYM={};for(const k in KINDS)SYM[k]=KINDS[k][1],ART[k]=KINDS[k][3];
+const GROUPS=[...new Set(Object.values(KINDS).map(k=>k[0]))];
+// picks the first poster from what the business typed: the longest matching word wins
+const WEAK=/^(builders?|contractors?|repairs?|rentals?|restaurants?|design\w*|agency|office|food|kitchens?|property|studio|homes?|maintenance|day ?care|child ?care|care|kids|children\w*|tools?|bar|party|gifts?|delivery|tech\w*|water\w*|schools?|art|band|power|health\w*|suppl\w*|equipment|storage|services?|shops?|stores?|markets?|retail|training|farm\w*|industrial|wholesal\w*|manufactur\w*|factory|online|outdoors?|locations?|classes|lessons|sales|guides?|plants?|machin\w*)$/i;
+const findPic=s=>{let best='',n=0;for(const k in KINDS)if(KINDS[k][2])for(const m of(s||'').matchAll(new RegExp('(?<!\\w)('+KINDS[k][2]+')(?!\\w)','gi'))){const v=m[0].length+(WEAK.test(m[0])?0:50);if(v>=n)n=v,best=k}return best};
+const STATES='Alabama,Alaska,Arizona,Arkansas,California,Colorado,Connecticut,Delaware,Florida,Georgia,Hawaii,Idaho,Illinois,Indiana,Iowa,Kansas,Kentucky,Louisiana,Maine,Maryland,Massachusetts,Michigan,Minnesota,Mississippi,Missouri,Montana,Nebraska,Nevada,New Hampshire,New Jersey,New Mexico,New York,North Carolina,North Dakota,Ohio,Oklahoma,Oregon,Pennsylvania,Rhode Island,South Carolina,South Dakota,Tennessee,Texas,Utah,Vermont,Virginia,Washington,West Virginia,Wisconsin,Wyoming'.split(',');
+const J_WHEN=['As soon as possible','This week','In the next month','By a set date','No rush'],HOMES=['House','Condo','Apartment','Townhouse','Mobile home','Other'];
+let uid=0;
+const title=l=>l.name||'Your business name',place=l=>l.town?`${l.town}, ${l.state||'your state'}`:l.state||'Your state';
+const symOf=l=>Object.hasOwn(SYM,l.sym)?l.sym:!SAMPLES.includes(l)&&!l.job&&findPic(l.what)||CATS[l.cat]||(l.job?'house':'letter'),palOf=l=>PAL[+l.color]?+l.color:0;
+const isPhoto=p=>/^data:image\/jpeg;base64,[A-Za-z0-9+/=]+$/.test(p||'');
+const poster=l=>{const p=palOf(l),v=(n,c)=>PAL[c].slice(1).map((h,i)=>`--${n}${i}:${h}`).join(';');return `<span class="poster" style="${v('x',p)};${v('y',(p+4)%PAL.length)}">${isPhoto(l.photo)?`<img src="${l.photo}" alt="">`:`<svg viewBox="0 0 600 400" aria-hidden="true">${ART[symOf(l)](l)}</svg>`}</span>`};
+const STAR='<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.500l3.200 6.900 7.500.9-5.500 5.200 1.400 7.400L12 18.300l-6.600 3.600 1.400-7.400L1.300 9.300l7.500-.9z"/></svg>';
+const stars=n=>`<span class="stars" role="img" aria-label="${n} out of 5 stars">${[1,2,3,4,5].map(i=>`<span class="${i>n?'off':''}">${STAR}</span>`).join('')}</span>`;
+const HEART='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.500C5 15.500 3 12 3 8.700A4.700 4.700 0 0 1 12 7a4.700 4.700 0 0 1 9 1.700c0 3.300-2 6.800-9 11.800z"/></svg>';
+const ago=n=>n<1?'Today':n===1?'Yesterday':n<14?`${n} days ago`:n<60?`${Math.round(n/7)} weeks ago`:`${Math.round(n/30.4)} months ago`,since=at=>Math.max(0,Math.floor((Date.now()-at)/864e5));
+const count=(n,w)=>`${n} ${w}${n===1?'':'s'}`;
+
+// What this visitor has posted and saved, kept in this browser
+let mine=get('mine',[]),myjobs=get('jobs',[]),saved=get('saved',[]),sent=get('sent',{}),answers=get('answers',{}),myrev=get('reviews',{});
+let F={q:'',state:'',min:'',sort:'new',cat:'',lic:false,free:false,urgent:false},JF={cat:'',state:''},notes={},step=0,editing=null,group='';
+const BLANK={
+ pro:()=>({name:'',what:'',cat:'',town:'',state:'',since:'',crew:'',area:'',hours:'',does:'',lic:false,free:false,urgent:false,owner:'',email:'',story:'',color:1,sym:'',photo:''}),
+ job:()=>({what:'',cat:'',town:'',state:'',when:'',home:'',story:'',owner:'',email:'',color:new Date().getDate()%PAL.length,job:true})};
+let kind='pro',D={pro:{...BLANK.pro(),...get('draft-pro',{})},job:{...BLANK.job(),...get('draft-job',{})}};
+const pros=()=>[...mine.map(l=>({...l,own:true,days:since(l.at),reviews:[]})),...SAMPLES],pro=id=>pros().find(l=>l.id===id);
+const jobs=()=>[...myjobs.map(l=>({...l,own:true,days:since(l.at),answers:[]})),...JOBS],job=id=>jobs().find(l=>l.id===id);
+const revs=l=>[...(myrev[l.id]?[{who:myrev[l.id].who,n:myrev[l.id].n,days:since(myrev[l.id].at),job:myrev[l.id].job,text:myrev[l.id].text,own:true}]:[]),...l.reviews.map(([who,n,days,job,text,reply])=>({who,n,days,job,text,reply}))];
+const score=l=>{const r=revs(l);return r.length?r.reduce((a,x)=>a+x.n,0)/r.length:0},rating=l=>score(l)?`${STAR} ${score(l).toFixed(1)}`:'New';
+const ans=j=>[...(answers[j.id]||[]).map(a=>({who:a.who,text:a.text,days:since(a.at),own:true})),...j.answers.map(([id,text,days])=>({id,who:title(pro(id)),text,days}))];
+
+const heart=l=>`<button class="save" data-save="${e(l.id)}" aria-pressed="${saved.includes(l.id)}" aria-label="Save ${e(title(l))}">${HEART}</button>`;
+const cap=l=>`<span class="cap"><span class="t">${e(title(l))}</span><span class="t">${rating(l)}</span><span class="mute">${e(l.what||'What you do')}, ${e(place(l))}</span><span class="mute">${revs(l).length?count(revs(l).length,'review'):'No reviews yet'}</span></span>`;
+const card=(l,plain)=>{const b=`${poster(l)}${l.own?'<span class="flag">Your business</span>':''}${cap(l)}`;return plain?b:`<article class="card"><a href="#pro-${e(l.id)}">${b}</a>${heart(l)}</article>`};
+const jobRow=j=>`<a href="#job-${e(j.id)}">${poster(j)}<b>${e(j.what||'What needs doing')}</b><span class="mute">${e(j.cat||'Kind of work')}<br>${e(place(j))}</span><span class="mute">${j.done?'Done':count(ans(j).length,'answer')}<br>${j.own?'Your job':ago(j.days)}</span></a>`;
+const opt=(list,v,none)=>`<option value="">${none}</option>`+list.map(x=>`<option${x===v?' selected':''}>${e(x)}</option>`).join('');
+
+function drawHome(){
+ $('#street').innerHTML=pros().sort((a,b)=>a.days-b.days).slice(0,6).map(l=>`<a href="#pro-${e(l.id)}">${poster(l)}${cap(l)}</a>`).join('');
+ $('#homejobs').innerHTML=jobs().filter(j=>!j.done).slice(0,4).map(jobRow).join('');
+ $('#state').innerHTML=opt(STATES,F.state,'All states');drawList()}
+const ORD={top:(a,b)=>score(b)-score(a)||revs(b).length-revs(a).length,most:(a,b)=>revs(b).length-revs(a).length,new:(a,b)=>a.days-b.days,old:(a,b)=>(a.since||9999)-(b.since||9999)};
+function drawList(){
+ const w=F.q.toLowerCase().split(/\s+/).filter(Boolean),r=pros().filter(l=>{const t=[title(l),l.what,l.cat,place(l),l.does,l.area,l.story].join(' ').toLowerCase();return w.every(x=>t.includes(x))&&(!F.state||l.state===F.state)&&(!F.min||score(l)>=+F.min)&&(!F.cat||l.cat===F.cat)&&['lic','free','urgent'].every(k=>!F[k]||l[k])}).sort(ORD[F.sort]||ORD.new);
+ $('#count').textContent=count(r.length,'pro');
+ $('#list').innerHTML=r.map(l=>card(l)).join('')||'<div class="empty"><h3>No matches yet</h3><p>Try fewer filters, or post the job and let pros come to you.</p><div class="row"><button class="btn" data-clear>Clear filters</button><a class="btn line" href="#post-job">Post a job</a></div></div>';
+ $('#cats').innerHTML=['',...Object.keys(CATS)].map(c=>`<button data-cat="${e(c)}" aria-pressed="${F.cat===c}">${e(c||'All')}</button>`).join('');
+ $('#opts').innerHTML=[['lic','Licensed and insured'],['free','Free estimates'],['urgent','Takes emergencies']].map(([k,t])=>`<button data-opt="${k}" aria-pressed="${F[k]}">${t}</button>`).join('')}
+const syncF=()=>{for(const k of['q','state','min','sort'])$('#'+k).value=F[k];drawList()};
+const refresh=()=>{drawHome();const n=saved.filter(pro).length;$('#nsaved').textContent=n?` (${n})`:''};
+function toast(t,act,fn){const b=$('#toast');b.textContent=t;if(act){const k=document.createElement('button');k.textContent=act;k.onclick=()=>{b.hidden=true;fn()};b.append(k)}b.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>b.hidden=true,6000)}
+
+const P=$('#v-page');
+// Small forms (message, answer, review): what's typed is kept in notes until it's sent
+const note=(f,k)=>notes[f]?.[k]??notes.me?.[k]??'';
+const inp=(f,k,l,o='')=>`<label class="f">${l}<input id="${f}-${k}" name="${k}" maxlength="80" ${o} value="${e(note(f,k))}"></label>`;
+const area=(f,k,l,ph)=>`<label class="f">${l}<textarea id="${f}-${k}" name="${k}" required placeholder="${e(ph)}">${e(notes[f]?.[k])}</textarea></label>`;
+const rows=r=>`<dl>${r.filter(x=>x[1]).map(([a,b])=>`<div><dt>${a}</dt><dd>${e(b)}</dd></div>`).join('')}</dl>`;
+
+function drawPro(l){
+ const who=e(l.owner||'the owner'),r=revs(l),n=r.length,f='msg-'+l.id,g='rev-'+l.id,yrs=l.since?new Date().getFullYear()-l.since:0;
+ P.innerHTML=`<div class="top"><h1 tabindex="-1">${e(title(l))}</h1></div>
+ <div class="split"><div>${poster(l)}</div><div class="info"><p class="t">${e(l.what)}<br><span class="mute">${e(place(l))}${l.since?`<br>Since ${e(l.since)}`:''}</span></p><div><p class="mute">${n?`From ${count(n,'review')}${l.own?'':' (sample)'}`:'No reviews yet'}</p><p class="price">${rating(l)}</p><div class="row" style="margin-top:22px">${l.own?`<button class="btn" data-edit="${e(l.id)}">Edit listing</button>`:`<a class="btn" href="#pro-${e(l.id)}" data-goto="contact">Message ${who}</a><button class="btn line" data-save="${e(l.id)}" data-text aria-pressed="${saved.includes(l.id)}">${saved.includes(l.id)?'Saved':'Save'}</button>`}<a class="go" href="#pros">All pros →</a></div></div></div></div>
+ <div class="bar"><h2>At a glance</h2></div><div class="facts"><div><b>${yrs||'New'}</b><span class="mute">${yrs===1?'year':yrs?'years':''} in business</span></div><div><b>${e(l.crew||1)}</b><span class="mute">${+l.crew>1?'people on the crew':'person on the crew'}</span></div><div><b>${l.free?'Free':'Ask'}</b><span class="mute">estimates</span></div><div><b>${l.urgent?'Yes':'No'}</b><span class="mute">emergency calls</span></div></div>
+ <div class="bar"><h2>From ${who}</h2><p class="story">${e(l.story)}</p></div>
+ <div class="bar" style="margin-top:20px"><h2>The details</h2>${rows([['Services',l.does],['Works in',l.area||place(l)],['Hours',l.hours],['License and insurance',l.lic?'The business says yes. Ask to see both.':'Not stated. Ask before you hire.']])}</div>
+ <section id="reviews"><div class="bar"><h2>Reviews</h2><p class="t mute">${n?l.own?'':'Made-up samples for this preview':'None yet'}</p></div>
+ ${n?`<div class="split"><p class="price" style="font-size:clamp(72px,13vw,210px)">${score(l).toFixed(1)}</p><div class="marks">${[5,4,3,2,1].map(k=>{const c=r.filter(x=>x.n===k).length;return `<p><span>${k} star${k>1?'s':''}</span><i style="width:${c/n*100}%"></i><span>${c}</span></p>`}).join('')}</div></div>
+ <div class="revs">${r.map(x=>`<article>${stars(x.n)}<p class="t">${e(x.text)}</p><p class="mute"><span style="color:var(--ink);font-weight:500">${e(x.who)}</span>, ${e(x.job)}<br>${ago(x.days)}</p>${x.reply?`<div class="reply"><p class="mute">Reply from ${who}</p><p>${e(x.reply)}</p></div>`:''}${x.own?`<button class="go" style="min-height:44px" data-unreview="${e(l.id)}">Delete your review</button>`:''}</article>`).join('')}</div>`:'<p class="mute">Reviews from customers will show up here.</p>'}</section>
+ ${l.own?'':`<div class="split" style="margin-top:40px">
+ <form class="stackf" id="contact" data-note="${e(f)}"><h2>Message ${who}</h2>${sent[l.id]?`<p class="mute">Your message is saved in this browser. This preview doesn't deliver messages yet.</p><p class="story">${e(sent[l.id].text)}</p><button type="button" class="btn line" data-again="${e(l.id)}">Write another</button>`:`${inp(f,'who','Your name','required autocomplete="name"')}${inp(f,'email','Email','required type="email" autocomplete="email"')}${area(f,'text','What do you need done?','What is wrong, where it is in the house, and when you are home.')}<button class="btn">Save message</button><p class="small mute">Preview only: this is kept in your browser and not delivered.</p>`}</form>
+ <form class="block" id="review" data-note="${e(g)}"><h2>${myrev[l.id]?'You reviewed '+e(title(l)):'Hired them? Leave a review'}</h2>${myrev[l.id]?`<p class="t">Your review is above, and only you can see it in this preview.</p>`:`<fieldset><legend>Your rating</legend><div class="rate">${[1,2,3,4,5].map(i=>`<label><input type="radio" name="n" value="${i}" id="${e(g)}-n${i}" aria-label="${count(i,'star')}" required${+notes[g]?.n===i?' checked':''}>${STAR}</label>`).join('')}</div></fieldset>${inp(g,'who','Your first name','required autocomplete="given-name"')}${inp(g,'job','What did they do?','required placeholder="Water heater"')}${area(g,'text','How did it go?','What went well, and what could have gone better.')}<button class="btn">Save review</button>`}</form></div>`}`}
+
+function drawJobs(){
+ const r=jobs().filter(j=>(!JF.cat||j.cat===JF.cat)&&(!JF.state||j.state===JF.state));
+ P.innerHTML=`<div class="top"><h1 tabindex="-1">Jobs from homeowners</h1></div><a class="offer" href="#post-job"><b>Post a job</b><span class="t">Two short steps →</span></a>
+ <div class="tools" style="grid-template-columns:1fr 1fr;margin:20px 0 32px"><label class="f">Kind of work<select id="jf-cat">${opt(Object.keys(CATS),JF.cat,'All kinds')}</select></label><label class="f">State<select id="jf-state">${opt(STATES,JF.state,'All states')}</select></label></div>
+ <div class="jobs" style="border-top:1px solid var(--line)">${r.map(jobRow).join('')}</div>${r.length?'<p class="small mute" style="margin-top:28px">Sample jobs. The people and houses are made up.</p>':'<div class="empty" style="padding-top:20px"><h3>No jobs match</h3><p>Try another state or kind of work.</p></div>'}`;
+ for(const k of['cat','state'])$('#jf-'+k).addEventListener('change',v=>{JF[k]=v.target.value;drawJobs();$('#jf-'+k).focus()})}
+function drawJob(j){
+ const a=ans(j),f='ans-'+j.id,who=e(j.owner||'the homeowner'),wrote=(answers[j.id]||[]).length;if(mine[0]&&!notes[f]?.who)notes[f]={...notes[f],who:mine[0].name};
+ P.innerHTML=`<div class="top"><h1 tabindex="-1">${e(j.what)}</h1></div>
+ <div class="split"><div>${poster(j)}</div><div class="info"><p class="t">${e(j.cat)}<br><span class="mute">${e(place(j))}<br>${j.own?'Your job':'Posted by '+who}, ${ago(j.days).toLowerCase()}</span></p><div><p class="mute">When</p><p class="price" style="font-size:clamp(36px,4.6vw,76px)">${j.done?'Done':e(j.when||'No rush')}</p><div class="row" style="margin-top:22px">${j.own?`<button class="btn" data-editjob="${e(j.id)}">Edit job</button><button class="btn line" data-done="${e(j.id)}">${j.done?'Reopen':'Mark as done'}</button>`:`<a class="btn" href="#job-${e(j.id)}" data-goto="contact">Answer this job</a>`}<a class="go" href="#jobs">All jobs →</a></div></div></div></div>
+ <div class="bar"><h2>What's needed</h2><p class="story">${e(j.story)}</p></div>
+ <div class="bar" style="margin-top:20px"><h2>The details</h2>${rows([['Home',j.home],['Kind of work',j.cat],['Where',place(j)],['Address','Shared by the homeowner once they pick someone']])}</div>
+ <div class="bar"><h2>${count(a.length,'answer')}</h2>${a.length?'':`<p class="t mute">${j.own?'Answers from pros will show up here.':'Be the first to answer.'}</p>`}</div>
+ <div class="revs" style="margin-top:0">${a.map(x=>{const l=x.id&&pro(x.id);return `<article>${l?`<a href="#pro-${e(l.id)}"><h3 class="t" style="margin:0;font-weight:500">${e(x.who)} <span class="mute" style="white-space:nowrap">${rating(l)}</span></h3></a>`:`<h3 class="t" style="margin:0;font-weight:500">${e(x.who)}</h3>`}<p class="t">${e(x.text)}</p><p class="mute">${x.own?'Written in this browser, ':''}${x.own?ago(x.days).toLowerCase():ago(x.days)}</p>${l?`<a class="go" href="#pro-${e(l.id)}">See their page →</a>`:''}</article>`}).join('')}</div>
+ ${j.done?'':`<div class="split" style="margin-top:32px"><form class="stackf" id="contact" data-note="${e(f)}"><h2>${j.own?'Try an answer':wrote?'Add to your answer':'Answer '+who}</h2>${j.own?'<p class="mute">In this preview you can play the pro too, to see how an answer looks.</p>':''}${inp(f,'who','Business name','required')}${inp(f,'email','Email','required type="email" autocomplete="email"')}${area(f,'text','Your answer','How you would handle it, what you need to know, and when you could come.')}<button class="btn">Save answer</button><p class="small mute">Preview only: this is kept in your browser and not delivered.</p></form><div class="block"><h2>Answering well</h2><p class="t">Say what you think is going on, ask for the photo you need, and offer a day.</p><p class="t">Haven't listed your business yet? Homeowners look at your page before they write back.</p><a class="btn" href="#join">List your business</a></div></div>`}`}
+
+const simple=(h,sub,items,none)=>P.innerHTML=`<div class="top"><h1 tabindex="-1">${h}</h1></div><div class="bar" style="margin-top:0"><p class="t mute">${sub}</p></div><div class="grid" style="margin-top:0">${items||none}</div>`;
+function drawSaved(){simple('Saved pros','Kept in this browser.',pros().filter(l=>saved.includes(l.id)).map(l=>card(l)).join(''),'<div class="empty"><h3>Nothing saved yet</h3><p>Tap the heart on any pro to keep them here.</p><a class="btn" href="#pros">Browse pros</a></div>')}
+function drawMine(){
+ const act=(t,b)=>`<button class="go" style="min-height:44px" ${t}>${b}</button>`,m=Object.keys(sent).map(id=>[pro(id),sent[id]]).filter(x=>x[0]);
+ P.innerHTML=`<div class="top"><h1 tabindex="-1">My page</h1></div>
+ <div class="bar" style="margin-top:0"><h2>My jobs</h2><div class="r t"><a class="go" href="#post-job">Post a job →</a></div></div>${myjobs.length?`<div class="jobs">${myjobs.map(j=>`${jobRow(job(j.id))}<div class="row">${act(`data-editjob="${e(j.id)}"`,'Edit')}${act(`data-done="${e(j.id)}"`,j.done?'Reopen':'Mark as done')}${act(`data-deljob="${e(j.id)}"`,'Delete')}</div>`).join('')}</div>`:'<p class="mute">Jobs you post will be kept here, with the answers you get.</p>'}
+ <div class="bar"><h2>My messages</h2><div class="r t"><a class="go" href="#pros">Browse pros →</a></div></div>${m.length?`<div class="revs" style="margin-top:0">${m.map(([l,s])=>`<article><a href="#pro-${e(l.id)}"><h3 class="t" style="margin:0;font-weight:500">To ${e(title(l))}</h3></a><p class="t">${e(s.text)}</p><p class="mute">Saved ${ago(since(s.at)).toLowerCase()}, not delivered in this preview</p></article>`).join('')}</div>`:'<p class="mute">Messages you write to pros will be kept here.</p>'}
+ <div class="bar"><h2>My business</h2><div class="r t"><a class="go" href="#join">List your business →</a></div></div>${mine.length?`<div class="grid" style="margin-top:0">${mine.map(l=>`<div class="card">${card(pro(l.id))}<div class="row" style="margin-top:6px">${act(`data-edit="${e(l.id)}"`,'Edit')}${act(`data-del="${e(l.id)}"`,'Delete')}</div></div>`).join('')}</div>`:'<p class="mute">If you do the work, your listing will be kept here.</p>'}`}
+
+// The two posting forms
+const fld=(k,l,o={})=>{const d=D[kind];return `<label class="f ${o.w?'w':''}">${l}${o.area?`<textarea id="s-${k}" data-k="${k}" placeholder="${e(o.ph)}">${e(d[k])}</textarea>`:o.opts?`<select id="s-${k}" data-k="${k}">${opt(o.opts,d[k],'Choose one')}</select>`:`<input id="s-${k}" data-k="${k}" ${o.n?'inputmode="numeric"':''} type="${o.type||'text'}" maxlength="${o.max||80}" placeholder="${e(o.ph)}" value="${e(d[k])}">`}${o.hint?`<span class="hint">${o.hint}</span>`:''}<span class="err" id="e-${k}"></span></label>`};
+const chk=(k,l,h)=>`<label class="check w"><input type="checkbox" id="s-${k}" data-k="${k}"${D[kind][k]?' checked':''}><span>${l}<span class="hint">${h}</span></span></label>`;
+const FORMS={
+pro:{h:'List your business',edit:'Edit your listing',go:'Publish listing',see:'How homeowners will see it',steps:['The business','The work','Your story','Your poster'],need:[['name','what','cat','state'],['does'],['owner','email','story'],[]],
+ draw:[
+ ()=>fld('name','Business name',{w:1,max:40})+fld('what','What are you?',{ph:'Plumber, roofer, house cleaner',max:40})+fld('cat','Kind of work',{opts:Object.keys(CATS)})+fld('town','Town or city')+fld('state','State',{opts:STATES})+fld('since','Year you started',{n:1,max:4,ph:'1998'})+fld('crew','People on the crew',{n:1,max:4}),
+ ()=>fld('does','What do you do?',{w:1,ph:'Leaks, water heaters, drains',max:140})+fld('area','Where do you work?',{ph:'Dayton and 25 miles around'})+fld('hours','Hours',{ph:'Weekdays 8 to 5'})+chk('lic','Licensed and insured','Homeowners will be told to ask for proof.')+chk('free','Free estimates','You come and look before quoting.')+chk('urgent','I take emergencies','People can reach you outside normal hours.'),
+ ()=>fld('owner','Your first name',{max:30})+fld('email','Your email',{type:'email',hint:'Kept private, never shown on the listing'})+fld('story','Your story',{w:1,area:1,ph:'How you started, how you like to work, and what customers can expect at the door.'}),
+ ()=>`<fieldset class="w"><legend>Poster</legend><div class="groups" id="groups" role="group" aria-label="Kind of poster"></div><div class="pick" id="kinds"></div></fieldset><fieldset class="w"><legend>Color</legend><div class="pick" id="cols"></div></fieldset><div class="w"><label class="f">Or use a photo<input type="file" id="s-photo" accept="image/*"><span class="hint">Shown in place of the poster.</span><span class="err" id="e-photo"></span></label><button type="button" class="go" id="nophoto" style="min-height:44px"${D.pro.photo?'':' hidden'}>Remove photo</button></div>`]},
+job:{h:'Post a job',edit:'Edit your job',go:'Post job',see:'How pros will see it',steps:['The job','About you'],need:[['what','cat','story'],['state','owner','email']],
+ draw:[
+ ()=>fld('what','What needs doing?',{w:1,max:70,ph:'Kitchen faucet leaks'})+fld('cat','Kind of work',{opts:Object.keys(CATS)})+fld('when','When?',{opts:J_WHEN})+fld('story','Tell pros about it',{w:1,area:1,ph:'What is happening, how long it has been going on, and anything you have already tried.'}),
+ ()=>fld('town','Town or city')+fld('state','State',{opts:STATES})+fld('home','Kind of home',{opts:HOMES})+fld('owner','Your first name',{max:30})+fld('email','Your email',{w:1,type:'email',hint:'Kept private. Leave your street address out until you pick someone.'})]}};
+const last=()=>FORMS[kind].steps.length-1;
+const looks=()=>{if(kind!=='pro'||step!==3)return;const d=D.pro,s=symOf(d),g=group||KINDS[s][0];$('#groups').innerHTML=GROUPS.map((n,i)=>`<button type="button" data-group="${i}" aria-pressed="${n===g}">${e(n)}</button>`).join('');$('#kinds').innerHTML=Object.keys(KINDS).filter(k=>KINDS[k][0]===g).map(k=>`<button type="button" data-kind="${k}" aria-label="${SYM[k]}" aria-pressed="${s===k}">${poster({...d,sym:k,photo:''})}</button>`).join('');$('#cols').innerHTML=PAL.map((p,i)=>`<button type="button" data-col="${i}" aria-pressed="${palOf(d)===i}">${poster({...d,color:i,photo:''})}${p[0]}</button>`).join('')};
+function live(){const d=D[kind],v=$('#preview');if(v)v.innerHTML=kind==='pro'?card({...d,reviews:[]},true):`${poster(d)}<span class="cap"><span class="t">${e(d.what||'What needs doing')}</span><span></span><span class="mute">${e(d.cat||'Kind of work')}, ${e(place(d))}</span><span class="mute">${e(d.when)}</span></span>`;if(!editing)put('draft-'+kind,d)}
+function drawForm(){const f=FORMS[kind];
+ P.innerHTML=`<div class="top"><h1 tabindex="-1">${editing?f.edit:f.h}</h1></div><div class="sell"><form id="sform" novalidate><ol class="steps ${kind==='pro'?'four':'two'}">${f.steps.map((s,i)=>`<li><button type="button" data-step="${i}" class="${i<step?'done':''}"${i===step?' aria-current="step"':''}>${s}</button></li>`).join('')}</ol><div class="fields">${f.draw[step]()}</div><div class="row" style="margin-top:36px">${step?`<button type="button" class="btn line" data-step="${step-1}">Back</button>`:''}<button class="btn">${step<last()?'Continue →':editing?'Save changes':f.go}</button><span class="small mute">${editing?'':'Draft saves as you type'}</span></div></form><aside><p class="small mute" style="margin-bottom:8px">${f.see}</p><div id="preview" style="position:relative"></div></aside></div>`;looks();live()}
+const checks=i=>[...FORMS[kind].need[i],...(kind==='pro'&&!i?['since']:[])];
+const problem=k=>{const v=String(D[kind][k]??'').trim();if(FORMS[kind].need.flat().includes(k)&&!v)return 'Please fill this in';if(k==='email'&&!/^\S+@\S+\.\S+$/.test(v))return 'Check the email address';if(k==='since'&&v&&!(+v>=1800&&+v<=new Date().getFullYear()))return 'Enter a year, like 1998';return ''};
+const valid=i=>{let first;for(const k of checks(i)){const t=problem(k),x=$('#e-'+k);if(x)x.textContent=t;$('#s-'+k)?.setAttribute('aria-invalid',!!t);if(t)first??=k}if(first)$('#s-'+first)?.focus();return !first};
+const goStep=n=>{while(step<n){if(!valid(step))return;step++;drawForm()}step=n;drawForm();P.querySelector('h1').focus({preventScroll:true});scrollTo(0,0)};
+function publish(){
+ for(let i=0;i<=last();i++)if(checks(i).some(problem)){step=i;drawForm();valid(i);return}
+ const isPro=kind==='pro',d=D[kind],list=isPro?mine:myjobs,old=list.find(x=>x.id===editing),l={...d,id:editing||'u'+Date.now().toString(36),at:old?.at||Date.now()};
+ if(isPro){l.sym=symOf(d);l.crew=+String(d.crew).replace(/\D/g,'')||1}
+ const next=old?list.map(x=>x.id===editing?l:x):[l,...list],ok=put(isPro?'mine':'jobs',next);
+ if(!ok&&l.photo){if(step!==3){step=3;drawForm()}$('#e-photo').textContent='This browser has no room for the photo. Remove it and try again.';return}
+ if(isPro)mine=next;else myjobs=next;if(!old)put('draft-'+kind,{});editing=null;D[kind]=BLANK[kind]();step=0;refresh();toast(old?'Changes saved':isPro?'Your listing is up, in this browser only':'Your job is up, in this browser only');location.hash=(isPro?'pro-':'job-')+l.id}
+
+const toPros=smooth=>$('#pros-top').scrollIntoView({behavior:smooth&&!matchMedia('(prefers-reduced-motion:reduce)').matches?'smooth':'auto'});
+let formAt='';
+function route(first){
+ const onHome=!$('#v-home').hidden,h=location.hash.slice(1)||'home',home=h==='home'||h==='pros',how=h==='how'||h==='checklist';
+ $$('header a').forEach(a=>a.getAttribute('href')==='#'+(how?'how':h.startsWith('job-')||h==='post-job'?'jobs':h.startsWith('pro-')?'pros':h)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ $('#v-home').hidden=!home;$('#v-how').hidden=!how;P.hidden=home||how;
+ const form={join:'pro','post-job':'job'}[h];
+ if(editing&&form!==kind){editing=null;D[kind]={...BLANK[kind](),...get('draft-'+kind,{})};step=0}
+ if(formAt!==h&&!editing&&!first)step=0;formAt=h;
+ if(home||how){P.innerHTML='';if(h==='pros')toPros(!first&&onHome);else if(h==='checklist')$('#checklist').scrollIntoView();else if(!first){scrollTo(0,0);$(home?'#v-home h1':'#v-how h1').focus({preventScroll:true})}return}
+ if(form){kind=form;step=Math.min(step,last());drawForm()}
+ else if(h==='saved')drawSaved();else if(h==='mine')drawMine();else if(h==='jobs')drawJobs();
+ else{const l=h.startsWith('pro-')&&pro(h.slice(4)),j=h.startsWith('job-')&&job(h.slice(4));l?drawPro(l):j?drawJob(j):simple('That page isn\'t here','It may have been removed.','','<div class="empty"><a class="btn" href="#pros">Browse pros</a></div>')}
+ scrollTo(0,0);if(!first)P.querySelector('h1')?.focus({preventScroll:true})}
+addEventListener('hashchange',()=>route());
+
+const startEdit=(k,l)=>{kind=k;D[k]={...BLANK[k](),...l};editing=l.id;step=0;location.hash=k==='pro'?'join':'post-job'};
+document.addEventListener('click',v=>{const b=v.target.closest('button,a');if(!b)return;const t=b.dataset;
+ if(b.getAttribute('href')==='#pros'&&location.hash==='#pros')toPros(true);
+ if(t.goto){v.preventDefault();$('#'+t.goto).scrollIntoView({block:'center'});$(`#${t.goto} input`)?.focus({preventScroll:true})}
+ if(t.save){const i=t.save,on=!saved.includes(i);saved=on?[...saved,i]:saved.filter(x=>x!==i);put('saved',saved);const n=saved.filter(pro).length;$('#nsaved').textContent=n?` (${n})`:'';$$(`[data-save="${CSS.escape(i)}"]`).forEach(x=>{x.setAttribute('aria-pressed',on);if('text'in x.dataset)x.textContent=on?'Saved':'Save'});if(location.hash==='#saved')drawSaved()}
+ if('cat'in t){F.cat=t.cat;drawList();$(`[data-cat="${CSS.escape(t.cat)}"]`).focus()}if(t.opt){F[t.opt]=!F[t.opt];drawList();$(`[data-opt=${t.opt}]`).focus()}
+ if('clear'in t){F={q:'',state:'',min:'',sort:F.sort,cat:'',lic:false,free:false,urgent:false};syncF()}
+ if(t.again){delete sent[t.again];put('sent',sent);drawPro(pro(t.again));$('#contact').scrollIntoView({block:'center'})}
+ if(t.unreview){const id=t.unreview,old=myrev[id];delete myrev[id];put('reviews',myrev);refresh();drawPro(pro(id));toast('Review deleted','Undo',()=>{myrev[id]=old;put('reviews',myrev);refresh();if(location.hash==='#pro-'+id)drawPro(pro(id))})}
+ if(t.step){group='';goStep(+t.step)}if(t.group){group=GROUPS[t.group];looks();$(`[data-group="${t.group}"]`).focus()}if(t.kind){D.pro.sym=t.kind;looks();live();$(`[data-kind=${t.kind}]`).focus()}if(t.col){D.pro.color=+t.col;looks();live();$(`[data-col="${t.col}"]`).focus()}
+ if(b.id==='nophoto'){D.pro.photo='';$('#s-photo').value='';b.hidden=true;live()}
+ if(t.edit)startEdit('pro',mine.find(x=>x.id===t.edit));if(t.editjob)startEdit('job',myjobs.find(x=>x.id===t.editjob));
+ if(t.done){myjobs=myjobs.map(x=>x.id===t.done?{...x,done:!x.done}:x);put('jobs',myjobs);refresh();location.hash==='#mine'?drawMine():drawJob(job(t.done))}
+ if(t.del){const old=mine;mine=mine.filter(x=>x.id!==t.del);put('mine',mine);refresh();drawMine();toast('Listing deleted','Undo',()=>{mine=old;put('mine',mine);refresh();if(location.hash==='#mine')drawMine()})}
+ if(t.deljob){const old=myjobs;myjobs=myjobs.filter(x=>x.id!==t.deljob);put('jobs',myjobs);refresh();drawMine();toast('Job deleted','Undo',()=>{myjobs=old;put('jobs',myjobs);refresh();if(location.hash==='#mine')drawMine()})}
+});
+P.addEventListener('input',v=>{const k=v.target.dataset.k,f=v.target.form?.dataset.note;if(f)notes[f]={...notes[f],[v.target.name]:v.target.value};if(!k)return;D[kind][k]=v.target.type==='checkbox'?v.target.checked:v.target.value;if($('#e-'+k)?.textContent)$('#e-'+k).textContent=problem(k);live()});
+P.addEventListener('submit',v=>{v.preventDefault();if(v.target.id==='sform'){step<last()?goStep(step+1):publish();return}
+ const f=v.target.dataset.note,x=Object.fromEntries(new FormData(v.target)),id=f.slice(4);if(!x.text.trim())return;
+ if(f.startsWith('msg-')){notes.me={who:x.who,email:x.email};sent[id]={text:x.text,at:Date.now()};put('sent',sent);delete notes[f];drawPro(pro(id));$('#contact').scrollIntoView({block:'center'})}
+ if(f.startsWith('ans-')){answers[id]=[...(answers[id]||[]),{who:x.who,text:x.text,at:Date.now()}];put('answers',answers);notes[f]={who:x.who,email:x.email};refresh();drawJob(job(id));toast('Answer saved, in this browser only')}
+ if(f.startsWith('rev-')){myrev[id]={who:x.who,n:+x.n,job:x.job,text:x.text,at:Date.now()};put('reviews',myrev);delete notes[f];refresh();drawPro(pro(id));$('#reviews').scrollIntoView();toast('Review saved, in this browser only')}});
+P.addEventListener('change',async v=>{if(v.target.id!=='s-photo'||!v.target.files[0])return;try{const m=await createImageBitmap(v.target.files[0]),s=Math.min(1,1100/Math.max(m.width,m.height)),c=document.createElement('canvas');c.width=m.width*s;c.height=m.height*s;c.getContext('2d').drawImage(m,0,0,c.width,c.height);D.pro.photo=c.toDataURL('image/jpeg',.8);$('#e-photo').textContent='';$('#nophoto').hidden=false;live()}catch{$('#e-photo').textContent="That file couldn't be opened. Try a JPG or PNG."}});
+for(const k of['q','state','min','sort'])$('#'+k).addEventListener('input',v=>{F[k]=v.target.value;drawList()});
+const walk=n=>$('#street').scrollBy({left:n*Math.max(240,$('#street').clientWidth*.6),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});$('#prev').onclick=()=>walk(-1);$('#next').onclick=()=>walk(1);
+$('#street').addEventListener('keydown',v=>{const n={ArrowLeft:-1,ArrowRight:1}[v.key];if(n){v.preventDefault();walk(n)}});
+const start=s=>{$$('[data-name]').forEach(x=>x.textContent=NAME);if(s?.F){({F,JF,notes,kind,step,editing}=s);D={pro:{...BLANK.pro(),...s.D.pro},job:{...BLANK.job(),...s.D.job}}}refresh();syncF();route(true)};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({F,JF,D,notes,kind,step,editing}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
